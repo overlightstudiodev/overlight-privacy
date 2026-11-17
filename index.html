@@ -16,24 +16,28 @@
 <body>
   <h1>Kebijakan Privasi</h1>
   <p><strong>Diet Mulai Besok</strong> — dikembangkan oleh OVERLIGHT Studio<br>
-  Terakhir diperbarui: Juni 2026</p>
+  Terakhir diperbarui: 17 November 2026</p>
 
   <h2>Data yang Dikumpulkan</h2>
   <ul>
     <li>Nama dan email dari akun Google (untuk login)</li>
     <li>Data makanan dan aktivitas yang kamu catat (diary)</li>
     <li>Berat badan yang kamu input secara manual</li>
+    <li>Profil tubuh untuk menghitung kebutuhan kalori: tinggi, usia, jenis kelamin, tingkat aktivitas, dan target berat</li>
     <li>Preferensi pengingat makan</li>
     <li>ID akun, jumlah pemakaian harian fitur, dan status langganan (disimpan di server kami)</li>
     <li>ID iklan perangkat dan data pemakaian dasar (oleh penyedia iklan, hanya untuk pengguna gratis)</li>
+    <li>Alamat IP perangkat saat memakai fitur AI (sebagian dalam bentuk tersamar/hash), untuk mencegah penyalahgunaan</li>
   </ul>
 
   <h2>Cara Kami Menggunakan Data</h2>
   <ul>
-    <li>Data diary disimpan di perangkatmu sendiri (lokal)</li>
+    <li>Data diary (makanan, aktivitas, berat badan, air minum), profil, preferensi, dan streak disimpan di perangkatmu</li>
+    <li>Data yang sama dicadangkan otomatis ke Google Cloud Firestore (Firebase) dan terhubung ke akunmu, supaya progres bisa dipulihkan setelah install ulang atau ganti HP. Cadangan hanya bisa diakses oleh akunmu sendiri dan dienkripsi saat dikirim maupun saat disimpan</li>
     <li>Foto makanan, teks makanan, dan chat ke fitur AI dikirim ke layanan AI hanya saat fitur dipakai untuk menghasilkan analisis/jawaban, dan tidak disimpan permanen</li>
     <li>ID akun, jumlah pemakaian, dan status langganan disimpan di server kami untuk menegakkan batas pemakaian harian dan mengelola langganan premium</li>
     <li>Email digunakan untuk identifikasi akun, tidak untuk keperluan marketing</li>
+    <li>Alamat IP dipakai untuk menegakkan batas pemakaian dan mencegah penyalahgunaan layanan AI, lalu dihapus otomatis paling lama 3 hari kemudian</li>
   </ul>
 
   <h2>Iklan</h2>
@@ -53,6 +57,8 @@
   <h2>Layanan Pihak Ketiga</h2>
   <ul>
     <li>Google Sign-In &amp; Firebase (autentikasi)</li>
+    <li>Google Cloud Firestore (cadangan progres)</li>
+    <li>Cloudflare (server perantara untuk fitur AI dan pencatatan kuota)</li>
     <li>Firebase Crashlytics (laporan error untuk perbaikan bug)</li>
     <li>Google AI / Gemini (analisis makanan &amp; asisten AI)</li>
     <li>Google AdMob (iklan)</li>
@@ -61,8 +67,8 @@
   </ul>
   <p>Layanan-layanan ini memiliki kebijakan privasi masing-masing.</p>
 
-  <h2>Penghapusan Data &amp; Akun</h2>
-  <p>Kamu bisa menghapus semua data diary kapan saja dari dalam aplikasi. Menghapus akun dari menu Pengaturan akan menghapus data akun terkait.</p>
+  <h2 id="penghapusan">Penghapusan Data &amp; Akun</h2>
+  <p>Kamu bisa menghapus semua data diary kapan saja dari dalam aplikasi. Menghapus akun dari menu Pengaturan akan menghapus cadangan progres di cloud beserta data akun terkait. Cadangan disimpan selama akunmu aktif.</p>
   <p>Untuk meminta penghapusan akun beserta seluruh data terkait di server kami, kirim email ke
   <a href="mailto:overlightstudio.dev@gmail.com?subject=Hapus%20Akun">overlightstudio.dev@gmail.com</a>
   dengan subjek <strong>"Hapus Akun"</strong>. Permintaan diproses paling lambat 30 hari.</p>
